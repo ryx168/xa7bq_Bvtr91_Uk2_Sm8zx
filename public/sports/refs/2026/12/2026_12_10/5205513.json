@@ -1,0 +1,50 @@
+[
+  {
+    "date": "",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "H2H",
+    "title": " - ",
+    "homeTeam": "",
+    "awayTeam": "",
+    "score": "-",
+    "matchId": "",
+    "targetMatchId": "5205513",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "09/12/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "Sol Plaatjie University Women\\s Hist",
+    "title": "Sol Plaatjie University Women's 0-3 Wits University FC Women's",
+    "homeTeam": "Sol Plaatjie University Women's",
+    "awayTeam": "Wits University FC Women's",
+    "score": "0-3",
+    "matchId": "5204331",
+    "targetMatchId": "5205513",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  }
+]
