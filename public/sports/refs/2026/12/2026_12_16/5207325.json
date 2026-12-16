@@ -1,0 +1,98 @@
+[
+  {
+    "date": "",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "H2H",
+    "title": " - ",
+    "homeTeam": "",
+    "awayTeam": "",
+    "score": "-",
+    "matchId": "",
+    "targetMatchId": "5207325",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "02/12/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "Yesil Yalova FK(U19) Hist",
+    "title": "Yesil Yalova FK(U19) 2-0 Yeni Karaman Spor(U19)",
+    "homeTeam": "Yesil Yalova FK(U19)",
+    "awayTeam": "Yeni Karaman Spor(U19)",
+    "score": "2-0",
+    "matchId": "5203017",
+    "targetMatchId": "5207325",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "21/01/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "Yesil Yalova FK(U19) Hist",
+    "title": "Dudullu SK(U19) 5-1 Yesil Yalova FK(U19)",
+    "homeTeam": "Dudullu SK(U19)",
+    "awayTeam": "Yesil Yalova FK(U19)",
+    "score": "5-1",
+    "matchId": "5025492",
+    "targetMatchId": "5207325",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "18/02/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "Kestel Cilekspor(U19) Hist",
+    "title": "Bulvarspor(U19) 1-2 Kestel Cilekspor(U19)",
+    "homeTeam": "Bulvarspor(U19)",
+    "awayTeam": "Kestel Cilekspor(U19)",
+    "score": "1-2",
+    "matchId": "5042332",
+    "targetMatchId": "5207325",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  }
+]

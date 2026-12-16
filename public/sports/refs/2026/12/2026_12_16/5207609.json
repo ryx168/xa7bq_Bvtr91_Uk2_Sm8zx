@@ -1,0 +1,98 @@
+[
+  {
+    "date": "",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "H2H",
+    "title": " - ",
+    "homeTeam": "",
+    "awayTeam": "",
+    "score": "-",
+    "matchId": "",
+    "targetMatchId": "5207609",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "02/04/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "Bulvarspor(U19) Hist",
+    "title": "Bulvarspor(U19) 4-2 Guzide Gebzespor(U19)",
+    "homeTeam": "Bulvarspor(U19)",
+    "awayTeam": "Guzide Gebzespor(U19)",
+    "score": "4-2",
+    "matchId": "5058711",
+    "targetMatchId": "5207609",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "11/03/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "Bulvarspor(U19) Hist",
+    "title": "Bulvarspor(U19) 6-2 Inkilapspor(U19)",
+    "homeTeam": "Bulvarspor(U19)",
+    "awayTeam": "Inkilapspor(U19)",
+    "score": "6-2",
+    "matchId": "5050972",
+    "targetMatchId": "5207609",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "18/02/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "Bulvarspor(U19) Hist",
+    "title": "Bulvarspor(U19) 1-2 Kestel Cilekspor(U19)",
+    "homeTeam": "Bulvarspor(U19)",
+    "awayTeam": "Kestel Cilekspor(U19)",
+    "score": "1-2",
+    "matchId": "5042332",
+    "targetMatchId": "5207609",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  }
+]
