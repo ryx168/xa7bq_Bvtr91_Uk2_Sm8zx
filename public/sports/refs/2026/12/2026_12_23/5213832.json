@@ -1,0 +1,122 @@
+[
+  {
+    "date": "",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "H2H",
+    "title": " - ",
+    "homeTeam": "",
+    "awayTeam": "",
+    "score": "-",
+    "matchId": "",
+    "targetMatchId": "5213832",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "16/11/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "Karamurselspor(U19) Hist",
+    "title": "Karamurselspor(U19) 3-1 Sancaktepe Belediye Spor(U19)",
+    "homeTeam": "Karamurselspor(U19)",
+    "awayTeam": "Sancaktepe Belediye Spor(U19)",
+    "score": "3-1",
+    "matchId": "5199755",
+    "targetMatchId": "5213832",
+    "goals": [
+      "",
+      "",
+      "45' 1-0",
+      "",
+      "55' 2-0",
+      "",
+      "80' 3-0<br>88' 3-1",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "09/12/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "Beykozspor 1908(U19) Hist",
+    "title": "Golcukspor(U19) 1-1 Beykozspor 1908(U19)",
+    "homeTeam": "Golcukspor(U19)",
+    "awayTeam": "Beykozspor 1908(U19)",
+    "score": "1-1",
+    "matchId": "5204261",
+    "targetMatchId": "5213832",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "02/12/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "Beykozspor 1908(U19) Hist",
+    "title": "Beykozspor 1908(U19) 1-1 Darica Genclerbirligi(U19)",
+    "homeTeam": "Beykozspor 1908(U19)",
+    "awayTeam": "Darica Genclerbirligi(U19)",
+    "score": "1-1",
+    "matchId": "5203013",
+    "targetMatchId": "5213832",
+    "goals": [
+      "",
+      "",
+      "45' 1-0",
+      "",
+      "",
+      "",
+      "79' 1-1",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "14/01/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "Beykozspor 1908(U19) Hist",
+    "title": "Beykozspor 1908(U19) 0-2 Guzide Gebzespor(U19)",
+    "homeTeam": "Beykozspor 1908(U19)",
+    "awayTeam": "Guzide Gebzespor(U19)",
+    "score": "0-2",
+    "matchId": "5022436",
+    "targetMatchId": "5213832",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  }
+]
