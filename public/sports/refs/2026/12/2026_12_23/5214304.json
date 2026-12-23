@@ -1,0 +1,98 @@
+[
+  {
+    "date": "",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "H2H",
+    "title": " - ",
+    "homeTeam": "",
+    "awayTeam": "",
+    "score": "-",
+    "matchId": "",
+    "targetMatchId": "5214304",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "24/11/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "ICL Mumbai Hist",
+    "title": "Young Guns FC Bandra 2-5 ICL Mumbai",
+    "homeTeam": "Young Guns FC Bandra",
+    "awayTeam": "ICL Mumbai",
+    "score": "2-5",
+    "matchId": "5201123",
+    "targetMatchId": "5214304",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "15/04/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "ICL Mumbai Hist",
+    "title": "ICL Mumbai 1-1 Maharashtra Oranje",
+    "homeTeam": "ICL Mumbai",
+    "awayTeam": "Maharashtra Oranje",
+    "score": "1-1",
+    "matchId": "5061360",
+    "targetMatchId": "5214304",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "08/04/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "ICL Mumbai Hist",
+    "title": "India On Track 0-2 ICL Mumbai",
+    "homeTeam": "India On Track",
+    "awayTeam": "ICL Mumbai",
+    "score": "0-2",
+    "matchId": "5060266",
+    "targetMatchId": "5214304",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  }
+]
