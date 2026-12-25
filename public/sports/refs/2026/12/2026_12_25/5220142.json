@@ -1,0 +1,50 @@
+[
+  {
+    "date": "",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "H2H",
+    "title": " - ",
+    "homeTeam": "",
+    "awayTeam": "",
+    "score": "-",
+    "matchId": "",
+    "targetMatchId": "5220142",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "23/10/21",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "Hapoel Ironi Karmiel(U19) Hist",
+    "title": "Hapoel Ironi Karmiel(U19) 0-2 Hapoel Natzrat Illit(U19)",
+    "homeTeam": "Hapoel Ironi Karmiel(U19)",
+    "awayTeam": "Hapoel Natzrat Illit(U19)",
+    "score": "0-2",
+    "matchId": "4246921",
+    "targetMatchId": "5220142",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  }
+]
