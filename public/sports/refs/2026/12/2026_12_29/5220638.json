@@ -1,0 +1,98 @@
+[
+  {
+    "date": "17/03/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "H2H",
+    "title": "CR Zaouia(U20) 0-2 SKAF Khemis Melina(U20)",
+    "homeTeam": "CR Zaouia(U20)",
+    "awayTeam": "SKAF Khemis Melina(U20)",
+    "score": "0-2",
+    "matchId": "5053263",
+    "targetMatchId": "5220638",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "17/03/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "CR Zaouia(U20) Hist",
+    "title": "CR Zaouia(U20) 0-2 SKAF Khemis Melina(U20)",
+    "homeTeam": "CR Zaouia(U20)",
+    "awayTeam": "SKAF Khemis Melina(U20)",
+    "score": "0-2",
+    "matchId": "5053263",
+    "targetMatchId": "5220638",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "14/02/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "CR Zaouia(U20) Hist",
+    "title": "ASO Chlef(U20) 2-0 CR Zaouia(U20)",
+    "homeTeam": "ASO Chlef(U20)",
+    "awayTeam": "CR Zaouia(U20)",
+    "score": "2-0",
+    "matchId": "5038607",
+    "targetMatchId": "5220638",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "17/03/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "SKAF Khemis Melina(U20) Hist",
+    "title": "CR Zaouia(U20) 0-2 SKAF Khemis Melina(U20)",
+    "homeTeam": "CR Zaouia(U20)",
+    "awayTeam": "SKAF Khemis Melina(U20)",
+    "score": "0-2",
+    "matchId": "5053263",
+    "targetMatchId": "5220638",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  }
+]
