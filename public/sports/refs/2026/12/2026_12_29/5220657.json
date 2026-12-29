@@ -1,0 +1,74 @@
+[
+  {
+    "date": "",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "H2H",
+    "title": " - ",
+    "homeTeam": "",
+    "awayTeam": "",
+    "score": "-",
+    "matchId": "",
+    "targetMatchId": "5220657",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "28/03/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "Wifak Medea(U20) Hist",
+    "title": "ASO Chlef(U20) 6-1 Wifak Medea(U20)",
+    "homeTeam": "ASO Chlef(U20)",
+    "awayTeam": "Wifak Medea(U20)",
+    "score": "6-1",
+    "matchId": "5057841",
+    "targetMatchId": "5220657",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  },
+  {
+    "date": "14/02/26",
+    "day": "",
+    "time": "",
+    "status": "FT",
+    "group": "Wifak Medea(U20) Hist",
+    "title": "RC Arbaa(U20) 2-0 Wifak Medea(U20)",
+    "homeTeam": "RC Arbaa(U20)",
+    "awayTeam": "Wifak Medea(U20)",
+    "score": "2-0",
+    "matchId": "5038609",
+    "targetMatchId": "5220657",
+    "goals": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "isReference": true
+  }
+]
