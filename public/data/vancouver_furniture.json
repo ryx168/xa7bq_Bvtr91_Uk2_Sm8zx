@@ -2,15 +2,25 @@
     {
         "id": "yp_fur_0",
         "city": "Vancouver",
-        "name": "Buy Rite Office Furnishings Ltd",
+        "name": "MJM Furniture - Surrey",
         "industry": "Furniture",
-        "website": "http://www.buyritebc.com/",
-        "phone": "604-999-7483",
-        "address": "408-1930 Pandora St, Vancouver, BC V5L 0C7",
+        "website": "http://www.mjmfurniture.com/",
+        "phone": "604-596-9901",
+        "address": "13570 77 Avenue, Surrey, BC V3W 6Y3",
         "start_date": "Unknown"
     },
     {
         "id": "yp_fur_1",
+        "city": "Vancouver",
+        "name": "MJM Furniture - Coquitlam",
+        "industry": "Furniture",
+        "website": "http://www.mjmfurniture.com/",
+        "phone": "604-522-1388",
+        "address": "1315 United Boulevard, Coquitlam, BC V3K 6V3",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_2",
         "city": "Vancouver",
         "name": "Ethan Allen Design Center",
         "industry": "Furniture",
@@ -20,157 +30,27 @@
         "start_date": "Unknown"
     },
     {
-        "id": "yp_fur_2",
+        "id": "yp_fur_3",
         "city": "Vancouver",
-        "name": "Sleep Country",
+        "name": "Brighouse Upholstering & Mfg Ltd",
         "industry": "Furniture",
-        "website": "N/A",
-        "phone": "604-876-9090",
-        "address": "3-4090 Main St, Vancouver, BC V5V 0C4",
+        "website": "http://brighouseupholstering.com/",
+        "phone": "778-382-3655",
+        "address": "5755 No. 3 Rd, Richmond, BC V6X 2C9",
         "start_date": "Unknown"
     },
     {
-        "id": "yp_fur_3",
+        "id": "yp_fur_4",
         "city": "Vancouver",
-        "name": "Pier 1 Imports",
+        "name": "Buy Rite Office Furnishings Ltd",
         "industry": "Furniture",
-        "website": "http://www.pier1.ca/",
-        "phone": "604-742-2340",
-        "address": "1702 Broadway W, Vancouver, BC V6J 1Y1",
+        "website": "http://www.buyritebc.com/",
+        "phone": "604-999-7483",
+        "address": "408-1930 Pandora St, Vancouver, BC V5L 0C7",
         "start_date": "Unknown"
     },
     {
         "id": "yp_fur_5",
-        "city": "Vancouver",
-        "name": "United Furniture Warehouse",
-        "industry": "Furniture",
-        "website": "N/A",
-        "phone": "604-430-8899",
-        "address": "3057 Grandview Hwy, Vancouver, BC V5M 2E4",
-        "start_date": "Unknown"
-    },
-    {
-        "id": "yp_fur_6",
-        "city": "Vancouver",
-        "name": "Direct Liquidation",
-        "industry": "Furniture",
-        "website": "https://www.directliquidation.ca/",
-        "phone": "604-294-2331",
-        "address": "2622 Nootka Street, Vancouver, BC V5C 5E3",
-        "start_date": "Unknown"
-    },
-    {
-        "id": "yp_fur_7",
-        "city": "Vancouver",
-        "name": "Save Now Furniture",
-        "industry": "Furniture",
-        "website": "http://savenowfurniture.com/",
-        "phone": "604-331-4665",
-        "address": "2005-928 Richards St, Vancouver, BC V6B 3C1",
-        "start_date": "Unknown"
-    },
-    {
-        "id": "yp_fur_8",
-        "city": "Vancouver",
-        "name": "Pallucci Furniture",
-        "industry": "Furniture",
-        "website": "https://www.palluccifurniture.ca/",
-        "phone": "604-568-4855",
-        "address": "1774 2 Ave W, Vancouver, BC V6J 1H6",
-        "start_date": "Unknown"
-    },
-    {
-        "id": "yp_fur_9",
-        "city": "Vancouver",
-        "name": "Country Furniture",
-        "industry": "Furniture",
-        "website": "https://www.facebook.com/pages/Country-Furniture/72402363442",
-        "phone": "604-738-6411",
-        "address": "852 Hastings St E, Vancouver, BC V6A 1R6",
-        "start_date": "Unknown"
-    },
-    {
-        "id": "yp_fur_11",
-        "city": "Vancouver",
-        "name": "Heritage Office Furnishings Ltd",
-        "industry": "Furniture",
-        "website": "N/A",
-        "phone": "604-261-1397",
-        "address": "1588 Rand Ave, Vancouver, BC V6P 3G2",
-        "start_date": "Unknown"
-    },
-    {
-        "id": "yp_fur_12",
-        "city": "Vancouver",
-        "name": "Ready Set Show Staging",
-        "industry": "Furniture",
-        "website": "http://www.houzz.com/pro/trisha370/__public",
-        "phone": "604-984-7469",
-        "address": "106 Garden Ave, North Vancouver, BC V7P 3H2",
-        "start_date": "Unknown"
-    },
-    {
-        "id": "yp_fur_13",
-        "city": "Vancouver",
-        "name": "Wooden Table Hospitality",
-        "industry": "Furniture",
-        "website": "N/A",
-        "phone": "604-838-6158",
-        "address": "1075 1St St W, North Vancouver, BC V7P 3T4",
-        "start_date": "Unknown"
-    },
-    {
-        "id": "yp_fur_14",
-        "city": "Vancouver",
-        "name": "Vancouver Sofa & Patio",
-        "industry": "Furniture",
-        "website": "N/A",
-        "phone": "604-770-3493",
-        "address": "127 Esplanade W, North Vancouver, BC V7M 1A1",
-        "start_date": "Unknown"
-    },
-    {
-        "id": "yp_fur_15",
-        "city": "Vancouver",
-        "name": "C & C Furniture Ltd",
-        "industry": "Furniture",
-        "website": "N/A",
-        "phone": "604-988-1672",
-        "address": "105-758 Copping St, North Vancouver, BC V7M 3G6",
-        "start_date": "Unknown"
-    },
-    {
-        "id": "yp_fur_16",
-        "city": "Vancouver",
-        "name": "Coker's Custom Classics",
-        "industry": "Furniture",
-        "website": "N/A",
-        "phone": "604-988-2227",
-        "address": "708 Copping St, North Vancouver, BC V7M 3G6",
-        "start_date": "Unknown"
-    },
-    {
-        "id": "yp_fur_17",
-        "city": "Vancouver",
-        "name": "Velles North Van Furniture Ltd",
-        "industry": "Furniture",
-        "website": "http://www.vellesfurniture.com/",
-        "phone": "604-985-2212",
-        "address": "1076 3rd St W, North Vancouver, BC V7P 3J6",
-        "start_date": "Unknown"
-    },
-    {
-        "id": "yp_fur_18",
-        "city": "Vancouver",
-        "name": "Oscar Granns Ltd",
-        "industry": "Furniture",
-        "website": "http://oscargranns.com/",
-        "phone": "604-987-9833",
-        "address": "237 1st St E, North Vancouver, BC V7L 1B4",
-        "start_date": "Unknown"
-    },
-    {
-        "id": "yp_fur_21",
         "city": "Vancouver",
         "name": "A A Furniture Repair & Refinishing",
         "industry": "Furniture",
@@ -180,7 +60,397 @@
         "start_date": "Unknown"
     },
     {
-        "id": "yp_fur_22",
+        "id": "yp_fur_6",
+        "city": "Vancouver",
+        "name": "Q Living Furniture",
+        "industry": "Furniture",
+        "website": "https://www.qlivingfurniture.com/",
+        "phone": "604-270-0880",
+        "address": "101-2771 Simpson Rd, Richmond, BC V6X 3H6",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_7",
+        "city": "Vancouver",
+        "name": "Bed Bath & Beyond",
+        "industry": "Furniture",
+        "website": "http://www.bedbathandbeyond.ca/",
+        "phone": "604-495-9876",
+        "address": "10153 King George Blvd, Surrey, BC V3T 2W1",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_9",
+        "city": "Vancouver",
+        "name": "JYSK",
+        "industry": "Furniture",
+        "website": "http://jysk.ca/",
+        "phone": "604-460-7900",
+        "address": "140-19800 Lougheed Highway, Pitt Meadows, BC V3Y 2W1",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_15",
+        "city": "Vancouver",
+        "name": "Leon's Furniture",
+        "industry": "Furniture",
+        "website": "https://www.leons.ca/pages/store-coquitlam?utm_source=extnet&utm_medium=referral",
+        "phone": "236-428-6812",
+        "address": "1395 United Boulevard, Coquitlam, BC V3K 6Y3",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_17",
+        "city": "Vancouver",
+        "name": "Modern Bean Bag Inc.",
+        "industry": "Furniture",
+        "website": "N/A",
+        "phone": "604-619-9918",
+        "address": "10070 Wolfe St, Mission, BC V4S 1G7",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_18",
+        "city": "Vancouver",
+        "name": "Bushworks Rustic Design",
+        "industry": "Furniture",
+        "website": "N/A",
+        "phone": "604-309-0200",
+        "address": "30904 Burgess Ave, Abbotsford, BC V4X 2A6",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_19",
+        "city": "Vancouver",
+        "name": "Hunt Furniture",
+        "industry": "Furniture",
+        "website": "N/A",
+        "phone": "604-615-6490",
+        "address": "105-31510 Gill Ave, Mission, BC V4S 0A1",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_20",
+        "city": "Vancouver",
+        "name": "Canada Home Store",
+        "industry": "Furniture",
+        "website": "N/A",
+        "phone": "604-820-8778",
+        "address": "32530 Lougheed Hwy, Mission, BC V2V 1A5",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_21",
+        "city": "Vancouver",
+        "name": "Furnishings Home",
+        "industry": "Furniture",
+        "website": "N/A",
+        "phone": "604-381-1155",
+        "address": "100-3122 Mt Lehman Rd, Abbotsford, BC V2T 0C5",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_23",
+        "city": "Vancouver",
+        "name": "Urban Barn",
+        "industry": "Furniture",
+        "website": "N/A",
+        "phone": "604-851-9122",
+        "address": "125j-3122 Mount Lehman Rd, Abbotsford, BC V2T 0C5",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_24",
+        "city": "Vancouver",
+        "name": "SD Furniture & Kitchen Cabinets Inc",
+        "industry": "Furniture",
+        "website": "N/A",
+        "phone": "778-666-8696",
+        "address": "30647 Sandpiper Dr, Abbotsford, BC V2T 5N3",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_25",
+        "city": "Vancouver",
+        "name": "Todd's Furniture Refinishing",
+        "industry": "Furniture",
+        "website": "http://www.toddsfurniturerefinishing.com/",
+        "phone": "604-820-5131",
+        "address": "32720 Adams Ave, Mission, BC V2V 2S1",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_26",
+        "city": "Vancouver",
+        "name": "Bombay",
+        "industry": "Furniture",
+        "website": "http://bombay.ca/",
+        "phone": "604-853-7110",
+        "address": "3122 Mt Lehman Rd, Abbotsford, BC V2T 0C5",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_27",
+        "city": "Vancouver",
+        "name": "Fraser Valley Craftsmen",
+        "industry": "Furniture",
+        "website": "http://www.facebook.com/5029",
+        "phone": "604-425-1533",
+        "address": "101-2680 Progressive Way, Abbotsford, BC V2T 6H9",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_28",
+        "city": "Vancouver",
+        "name": "CabinetBed Inc",
+        "industry": "Furniture",
+        "website": "http://www.canadianfurnituremfg.ca/",
+        "phone": "604-855-0309",
+        "address": "30552 Progressive Way, Abbotsford, BC V2T 6W3",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_29",
+        "city": "Vancouver",
+        "name": "Woodworks",
+        "industry": "Furniture",
+        "website": "N/A",
+        "phone": "604-859-7444",
+        "address": "2320 Peardonville Rd, Abbotsford, BC V2T 6J8",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_30",
+        "city": "Vancouver",
+        "name": "True North Furniture Co",
+        "industry": "Furniture",
+        "website": "N/A",
+        "phone": "604-856-5747",
+        "address": "2320 Peardonville Rd, Abbotsford, BC V2T 6J8",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_31",
+        "city": "Vancouver",
+        "name": "The Bargain Store",
+        "industry": "Furniture",
+        "website": "https://www.facebook.com/groups/321808634512720/permalink/1216416425051932/",
+        "phone": "604-826-3810",
+        "address": "33161 North Railway Ave, Mission, BC V2V 1E3",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_32",
+        "city": "Vancouver",
+        "name": "Mission New & Used Furniture Liquidators",
+        "industry": "Furniture",
+        "website": "https://www.facebook.com/missionnewandusedfurnitureliquidator",
+        "phone": "604-289-2436",
+        "address": "33219 North Railway Ave, Mission, BC V2V 1E4",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_33",
+        "city": "Vancouver",
+        "name": "Hometown Furniture & Appliances Ltd",
+        "industry": "Furniture",
+        "website": "N/A",
+        "phone": "604-820-2224",
+        "address": "33246 1St Ave, Mission, BC V2V 1G6",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_34",
+        "city": "Vancouver",
+        "name": "Sahara Furniture Mfg Inc",
+        "industry": "Furniture",
+        "website": "http://saharafurniture.com/",
+        "phone": "604-864-4181",
+        "address": "9-31088 Peardonville Rd, Abbotsford, BC V2T 6K5",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_0",
+        "city": "Vancouver",
+        "name": "Urban Garage",
+        "industry": "Furniture",
+        "website": "http://www.urbangarage.com/",
+        "phone": "604-620-8568",
+        "address": "3640 Hastings St E, Vancouver, BC V5K 2A9",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_1",
+        "city": "Vancouver",
+        "name": "McKellars Interiors",
+        "industry": "Furniture",
+        "website": "http://www.mckellarsinteriors.com/",
+        "phone": "604-734-1671",
+        "address": "1549 Pender St W, Vancouver, BC V6G 2T1",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_2",
+        "city": "Vancouver",
+        "name": "Buen Café",
+        "industry": "Furniture",
+        "website": "N/A",
+        "phone": "604-739-1767",
+        "address": "2350 4th Ave W, Vancouver, BC V6K 1P1",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_3",
+        "city": "Vancouver",
+        "name": "Furniture Salad",
+        "industry": "Furniture",
+        "website": "http://www.furnituresalad.ca/",
+        "phone": "604-732-7712",
+        "address": "4055 MacDonald St, Vancouver, BC V6L 2N8",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_4",
+        "city": "Vancouver",
+        "name": "Bulthaup Vancouver",
+        "industry": "Furniture",
+        "website": "http://www.vancouver.bulthaup.com/en",
+        "phone": "604-688-1881",
+        "address": "93 Cordova St W, Vancouver, BC V6B 1C8",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_5",
+        "city": "Vancouver",
+        "name": "Naughty Pine",
+        "industry": "Furniture",
+        "website": "http://www.naughtypine.com/",
+        "phone": "604-874-0114",
+        "address": "1218 Pender St E, Vancouver, BC V6A 1W8",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_6",
+        "city": "Vancouver",
+        "name": "EOY Designs",
+        "industry": "Furniture",
+        "website": "N/A",
+        "phone": "604-992-1952",
+        "address": "1189 Howe St, Vancouver, BC V6Z 2X4",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_7",
+        "city": "Vancouver",
+        "name": "Drometta Living",
+        "industry": "Furniture",
+        "website": "https://www.facebook.com/dromettaliving/",
+        "phone": "604-789-8863",
+        "address": "1915 Haro St, Vancouver, BC V6G 1H9",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_8",
+        "city": "Vancouver",
+        "name": "Zebo Designs",
+        "industry": "Furniture",
+        "website": "http://www.zebodesigns.com/",
+        "phone": "604-255-7473",
+        "address": "280-1000 Parker St, Vancouver, BC V6A 2H2",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_9",
+        "city": "Vancouver",
+        "name": "Charron Joe",
+        "industry": "Furniture",
+        "website": "http://www.facebook.com/114491025767527",
+        "phone": "604-261-2022",
+        "address": "7520 Balaclava St, Vancouver, BC V6N 0A3",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_10",
+        "city": "Vancouver",
+        "name": "Ready Set Show Staging",
+        "industry": "Furniture",
+        "website": "http://www.houzz.com/pro/trisha370/__public",
+        "phone": "604-984-7469",
+        "address": "106 Garden Ave, North Vancouver, BC V7P 3H2",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_11",
+        "city": "Vancouver",
+        "name": "Wooden Table Hospitality",
+        "industry": "Furniture",
+        "website": "N/A",
+        "phone": "604-838-6158",
+        "address": "1075 1St St W, North Vancouver, BC V7P 3T4",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_12",
+        "city": "Vancouver",
+        "name": "Vancouver Sofa & Patio",
+        "industry": "Furniture",
+        "website": "N/A",
+        "phone": "604-770-3493",
+        "address": "127 Esplanade W, North Vancouver, BC V7M 1A1",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_13",
+        "city": "Vancouver",
+        "name": "C & C Furniture Ltd",
+        "industry": "Furniture",
+        "website": "N/A",
+        "phone": "604-988-1672",
+        "address": "105-758 Copping St, North Vancouver, BC V7M 3G6",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_14",
+        "city": "Vancouver",
+        "name": "Coker's Custom Classics",
+        "industry": "Furniture",
+        "website": "N/A",
+        "phone": "604-988-2227",
+        "address": "708 Copping St, North Vancouver, BC V7M 3G6",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_15",
+        "city": "Vancouver",
+        "name": "Velles North Van Furniture Ltd",
+        "industry": "Furniture",
+        "website": "http://www.vellesfurniture.com/",
+        "phone": "604-985-2212",
+        "address": "1076 3rd St W, North Vancouver, BC V7P 3J6",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_16",
+        "city": "Vancouver",
+        "name": "Oscar Granns Ltd",
+        "industry": "Furniture",
+        "website": "http://oscargranns.com/",
+        "phone": "604-987-9833",
+        "address": "237 1st St E, North Vancouver, BC V7L 1B4",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_17",
+        "city": "Vancouver",
+        "name": "Country Furniture",
+        "industry": "Furniture",
+        "website": "http://theotherroom.ca/",
+        "phone": "604-971-5336",
+        "address": "1395 Pemberton Ave, North Vancouver, BC V7P 2R6",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_20",
         "city": "Vancouver",
         "name": "The Modern Source Inc.",
         "industry": "Furniture",
@@ -190,7 +460,7 @@
         "start_date": "Unknown"
     },
     {
-        "id": "yp_fur_23",
+        "id": "yp_fur_21",
         "city": "Vancouver",
         "name": "North Shore Custom Furniture Co.",
         "industry": "Furniture",
@@ -200,7 +470,7 @@
         "start_date": "Unknown"
     },
     {
-        "id": "yp_fur_24",
+        "id": "yp_fur_22",
         "city": "Vancouver",
         "name": "Cate Brown",
         "industry": "Furniture",
@@ -210,7 +480,7 @@
         "start_date": "Unknown"
     },
     {
-        "id": "yp_fur_25",
+        "id": "yp_fur_23",
         "city": "Vancouver",
         "name": "The Living Lab",
         "industry": "Furniture",
@@ -220,7 +490,7 @@
         "start_date": "Unknown"
     },
     {
-        "id": "yp_fur_27",
+        "id": "yp_fur_25",
         "city": "Vancouver",
         "name": "Mansour International Commerce",
         "industry": "Furniture",
@@ -230,7 +500,7 @@
         "start_date": "Unknown"
     },
     {
-        "id": "yp_fur_28",
+        "id": "yp_fur_26",
         "city": "Vancouver",
         "name": "Northwood Furniture Repair Services",
         "industry": "Furniture",
@@ -240,7 +510,17 @@
         "start_date": "Unknown"
     },
     {
-        "id": "yp_fur_30",
+        "id": "yp_fur_27",
+        "city": "Vancouver",
+        "name": "Pier 1 Imports",
+        "industry": "Furniture",
+        "website": "http://www.pier1.ca/",
+        "phone": "604-980-8888",
+        "address": "1595 Marine Dr, North Vancouver, BC V7P 1T8",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_28",
         "city": "Vancouver",
         "name": "Canadian Heritage Designs Ltd",
         "industry": "Furniture",
@@ -250,17 +530,7 @@
         "start_date": "Unknown"
     },
     {
-        "id": "yp_fur_31",
-        "city": "Vancouver",
-        "name": "Bed Bath & Beyond",
-        "industry": "Furniture",
-        "website": "http://www.bedbathandbeyond.ca/",
-        "phone": "604-904-1118",
-        "address": "200-845 Marine Dr, North Vancouver, BC V7P 0A8",
-        "start_date": "Unknown"
-    },
-    {
-        "id": "yp_fur_32",
+        "id": "yp_fur_30",
         "city": "Vancouver",
         "name": "Ginger Jar Furniture",
         "industry": "Furniture",
@@ -270,13 +540,33 @@
         "start_date": "Unknown"
     },
     {
-        "id": "yp_fur_33",
+        "id": "yp_fur_31",
         "city": "Vancouver",
         "name": "OMG It's Small",
         "industry": "Furniture",
         "website": "http://www.gingerjarinteriors.com/",
         "phone": "604-988-2789",
         "address": "1400 Marine Dr, North Vancouver, BC V7P 1T6",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_33",
+        "city": "Vancouver",
+        "name": "Showcase",
+        "industry": "Furniture",
+        "website": "http://shopatshowcasecanada.com/",
+        "phone": "604-980-5737",
+        "address": "103-935 Marine Dr, North Vancouver, BC V7P 1S3",
+        "start_date": "Unknown"
+    },
+    {
+        "id": "yp_fur_34",
+        "city": "Vancouver",
+        "name": "Ginger Jar",
+        "industry": "Furniture",
+        "website": "http://www.gingerjarfurniture.com/",
+        "phone": "604-988-7328",
+        "address": "1420 Fell Ave, North Vancouver, BC V7P 2K3",
         "start_date": "Unknown"
     }
 ]
